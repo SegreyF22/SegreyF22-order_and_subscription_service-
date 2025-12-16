@@ -18,7 +18,8 @@ class CustomUser(Base):
 
 Base.metadata.create_all(engine)
 
-bot = telebot.TeleBot('8083153363:AAFLITTlPQayAY98yx724nxKaGu1844dx4A')
+# bot = telebot.TeleBot('8083153363:AAFLITTlPQayAY98yx724nxKaGu1844dx4A')
+bot = telebot.TeleBot('8083153363:AAHCOwUVlTl0QEoJ48N5OIJwk5Xylif7-JY')
 
 def contact(message):
     session = Session()
